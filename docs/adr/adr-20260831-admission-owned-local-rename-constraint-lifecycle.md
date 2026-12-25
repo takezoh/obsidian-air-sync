@@ -14,7 +14,6 @@ tags:
 - safety
 owners: []
 relations:
-- {type: partOf, target: change-20260831-issue51-rename-evidence-lifecycle}
 - {type: references, target: adr-20260825-issue43-destructive-authorization}
 - {type: references, target: adr-20260831-admission-owns-identity-component-decisi}
 source_paths:

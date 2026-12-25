@@ -38,7 +38,6 @@ tags:
 - googledrive
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260923-gdrive-delta-relist-scope}
 - {type: references, target: adr-20260921-backend-module-api-v3}
 - {type: references, target: adr-20260920-backend-module-boundary}
 source_paths:

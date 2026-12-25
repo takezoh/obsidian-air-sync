@@ -13,7 +13,6 @@ tags:
 - checkpoint
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260902-sync-outcome-convergence}
 - {type: references, target: adr-20260902-authorized-operation-journal-with-nonreplaying-attention}
 source_paths:
 - src/fs/interface.ts

@@ -30,7 +30,6 @@ tags:
 - architecture
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260904-remote-rename-alias-arbitration}
 - {type: modifies, target: adr-20260831-admission-owns-identity-component-decisi}
 - {type: modifies, target: adr-20260831-admission-owned-local-rename-constraint-lifecycle}
 - {type: modifies, target: adr-20260901-admission-priority-pull}

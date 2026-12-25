@@ -31,7 +31,6 @@ tags:
 - conflict
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260908-bounded-rename-tracking}
 - {type: modifies, target: adr-20260902-fresh-state-reconciliation-for-rename-edits}
 - {type: modifies, target: adr-20260903-stateless-current-state-recovery}
 - {type: modifies, target: adr-20260904-remote-rename-alias-arbitration}

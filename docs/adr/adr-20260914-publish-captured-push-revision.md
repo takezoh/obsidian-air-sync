@@ -34,7 +34,6 @@ tags:
 - publication
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260914-in-flight-local-edit-publication}
 - {type: modifies, target: adr-20260908-converge-relational-ambiguity-with-a-pre}
 source_paths:
 - src/sync/content-snapshot.ts

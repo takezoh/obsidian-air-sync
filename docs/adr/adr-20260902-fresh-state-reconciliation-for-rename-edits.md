@@ -12,7 +12,6 @@ tags:
 - rename
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260902-sync-outcome-convergence}
 - {type: supersedes, target: adr-20260902-authorized-operation-journal-with-nonreplaying-attention}
 - {type: supersedes, target: adr-20260902-compound-conflict-resolution-and-conditional-mutation}
 - {type: modifies, target: adr-20260831-admission-owns-identity-component-decisi}

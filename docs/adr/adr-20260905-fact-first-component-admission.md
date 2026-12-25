@@ -9,7 +9,6 @@ decision_makers:
 tags: []
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260905-fact-first-component-admission}
 - {type: modifies, target: adr-20260904-remote-rename-alias-arbitration}
 source_paths: []
 summary: 'Accepted responsibility contracts: fact-first ordered component Admission,

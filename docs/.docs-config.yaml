@@ -1,10 +1,8 @@
 format_version: 2
 schemas_dir: schemas
 lint_targets:
-- changes/**/*.md
 - design/**/*.md
 - adr/adr-*.md
 - note/*.md
 - issue/*.md
 sqlite_path: index/docs.sqlite
-default_change_profile: sdd@1

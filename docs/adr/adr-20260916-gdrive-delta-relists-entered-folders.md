@@ -54,7 +54,6 @@ tags:
 - delta
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260915-gdrive-folder-reentry-enumeration}
 - {type: references, target: design-remote-backend-implementation-contract}
 - {type: references, target: adr-20260903-stateless-current-state-recovery}
 source_paths:

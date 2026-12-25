@@ -13,7 +13,6 @@ tags:
 - security
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260902-sync-outcome-convergence}
 - {type: references, target: adr-20260831-admission-owned-local-rename-constraint-lifecycle}
 - {type: references, target: adr-20260831-admission-owns-identity-component-decisi}
 source_paths:

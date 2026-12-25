@@ -13,8 +13,7 @@ tags:
 - architecture
 - rename
 owners: []
-relations:
-- {type: partOf, target: change-20260831-sync-decision-resource-components}
+relations: []
 source_paths:
 - src/sync/plan-admission.ts
 - src/sync/plan-admission-case-alias.ts

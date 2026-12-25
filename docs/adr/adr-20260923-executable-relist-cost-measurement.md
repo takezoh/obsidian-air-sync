@@ -37,7 +37,6 @@ tags:
 - verification
 owners: []
 relations:
-- {type: originatedFrom, target: change-20260923-gdrive-delta-relist-scope}
 - {type: references, target: adr-20260916-gdrive-delta-relists-entered-folders}
 source_paths:
 - tests/fs/managed/delta-completion.test.ts

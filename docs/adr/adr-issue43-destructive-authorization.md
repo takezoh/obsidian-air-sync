@@ -10,8 +10,7 @@ decision_makers:
 - user
 consulted: []
 informed: []
-relations:
-- {type: originatedFrom, target: change-20260825-issue43-destructive-authorization}
+relations: []
 source_paths:
 - src/sync/sync-cycle-planning.ts
 - src/sync/plan-admission.ts

@@ -7,7 +7,6 @@ created: '2026-09-27'
 tags: []
 owners: []
 relations:
-- {type: references, target: change-20260927-actionable-sync-diagnostics}
 - {type: references, target: design-backend-module-api}
 source_paths:
 - src/sync/failure-notice.ts

@@ -10,7 +10,6 @@ decision_makers:
 consulted:
 - change-20260922-backend-layer-namespace-reconciliation
 relations:
-- {type: modifies, target: change-20260916-cache-path-id-bijection}
 - {type: conformsTo, target: design-four-stage-sync-pipeline}
 consequences:
   positive:
